@@ -22,13 +22,14 @@ Use this spell on a entity with a Great Iota in the other hand to extract its sp
 ## Spirit Manifestation
 With spirit manifestation you can manifest a spirit in the physical realm. You need a spirit iota to manifest, a position or an entity as the manifestation target and a power of manifestation.
 For example: If you manifest a block at a position, you can summon a block or if you manifest an entity spirit on an entity, you summon an entity riden by the targeted entity.
-### Block Spirit
+### ![block_focus](https://github.com/Jempasam/Hexlink/assets/65395998/0ce20739-2aa9-4ce9-8a03-1e872be73a0a)Block Spirit
+
 If manifested at a position, it summon the block. If manifested at an entity, it simulate the entity stepping on the block or interacting with it.
-### Item Spirit
+### ![item_focus](https://github.com/Jempasam/Hexlink/assets/65395998/54825da2-55c1-44cc-b0f9-424114bbb9c4)Item Spirit
 If manifested at a position, it simulate the caster using the item at the block position. If manifested on the caster, it simulate the caster using the item. If manifested on an entity, it simulate the caster using the item on the entity.
-### Entity spirit
+### ![entity_focus](https://github.com/Jempasam/Hexlink/assets/65395998/e3da20d4-e29b-4548-974a-09849a106c01)Entity spirit
 If manifested at a position, it summon the entity. If manifested on an entity, it summon the entity ridden by the entity the spirit has been manifested on.
-### Potion
+### ![potion_focus](https://github.com/Jempasam/Hexlink/assets/65395998/63762e0c-412e-4022-a963-5150f383235e)Potion Spirit
 If manifested at a position, it summon a potion cloud. If manifested on an entity, it give the effect to the entity.
 
 ## Spirit Look
