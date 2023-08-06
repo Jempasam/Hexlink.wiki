@@ -1,3 +1,4 @@
+![Hexlink](https://github.com/Jempasam/Hexlink/assets/65395998/4ac285da-eebe-4636-ac9a-b703aa9b96a2)
 ## Great Focuses and Spirit ![](https://github.com/Jempasam/Hexlink/assets/65395998/0ce20739-2aa9-4ce9-8a03-1e872be73a0a)![](https://github.com/Jempasam/Hexlink/assets/65395998/54825da2-55c1-44cc-b0f9-424114bbb9c4)![](https://github.com/Jempasam/Hexlink/assets/65395998/e3da20d4-e29b-4548-974a-09849a106c01)![](https://github.com/Jempasam/Hexlink/assets/65395998/63762e0c-412e-4022-a963-5150f383235e)
 [Spirits](https://github.com/Jempasam/Hexlink/wiki/Spirits)
 
