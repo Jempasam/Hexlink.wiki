@@ -1,14 +1,22 @@
-# Spirit
-Spirits represent physical objects in the spirit world. Thanks to new patterns et great , you will be able to extract the spirits of different physical objects as a iota and then be able to manifest them. To use spirits you need to have great focus with spirits inside.
-![image](https://github.com/Jempasam/Hexlink/assets/65395998/0aa29006-b603-4591-94dd-c032925d8809)
-You can find them in dungeon chest. Some are already filled , some are empty so can fill them with anything. You can then read from them to get their spirit iotas.
+# Why
+Adding a good number of spell effects is time consuming. This mod just add a way for hex casting to interact with many interface like blocks, items or entities.
+*Warning*: A lot of chance to let the player becoming too OP
 
-# Spirit Extraction
-![image](https://github.com/Jempasam/Hexlink/assets/65395998/b2a67e41-9e06-4a66-bf8d-7a0d05f9a152)
-Use this spell on a entity with a Great Iota in the other hand to extract its spirit.
-A dropped block item for block spirits, a dropped item for item spirits, a dropped potion item for potion spirits and any dropped item from item spirit.
+# Content
+## Upgraded Book
+A better version of the spellbook:
+- He cast spell using the caster stack so you can add iotas on your stack as an input and he can can leave iotas on the stack as an output.
+- You can cast a spell by right clicking with it
+- If he is filled with a Spell Iota, it evaluate it, if he is filled with any other iota it add it on your stack and if it is filled with a list iota, it does the same on each iota of the list. You can then use iotas as constant values
 
-# Spirit Manifestation and Look
-![image](https://github.com/Jempasam/Hexlink/assets/65395998/17b93067-6007-4c29-bdca-38d9ef91a255)
-With spirit manifestation you can manifest a spirit in the physical realm.
-For example: If you manifest a block at a position, you can summon a block or if you manifest an entity spirit on an entity, you summon an entity rided by the targeted entity.
+## Great Focuses
+They contains spirits used in powerful spells. 
+- They can contains block spirits, entities spirits, potion spirits, etc
+- You can find them in chests empty or already filled.
+- Spirits are iotas used as constants for powerful patterns, you can manifest any spirit on any entity or any location.
+
+## Mixed Pigment
+New 2-colors custom pigments, expensives to craft but you can find predefined ones in various chests.
+
+## Focus Collar
+Simple focus trinket you can read from and to.
