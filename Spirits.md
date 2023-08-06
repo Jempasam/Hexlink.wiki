@@ -16,11 +16,11 @@ Use this spell on a entity with a Great Iota in the other hand to extract its sp
 - A dropped potion item for potion spirits
 - An entity for entity spirits
 
-The entity is destroyed in the process and you have an high chance to fail the extraction.  
+The entity is killed in the process and you have an high chance to fail the extraction.  
 Living entities need to have their health below 3.  
-Stacked dopped items give higher chance to succeed.  
+Dropped items stack count is taken into account.
 Extracting Entity Spirit have 2 time more chance to succeed.  
-You can change the chance of success with the gamerule *spiritExtractionSuccessProb*.  
+You can change the chance of success with the gamerule **spiritExtractionSuccessProb**.  
 (The chance of success for item, block or potion spirit and half the chance of success for entity spirit )
 
 # Using Spirits
