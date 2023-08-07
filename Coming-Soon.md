@@ -5,6 +5,9 @@
 - [IN PROGRESS] Configurable bag spirit usage for each spirit type in config
 - [IN PROGRESS] Block manifestation summon temporary blocks instead of everlasting blocks
 
+## Configuration
+- [IN PROGRESS] Black list and white list for spirit targets
+
 ## Block Manifestation rework
 - [IN PROGRESS] Block manifestation summon temporary blocks instead of everlasting blocks
 - [IN PROGRESS] Block manifestation on entity summon the block in a unreachable area before the player interact with it. Probably should allow use crafting table and containers blocks, but I think the block need to be near
