@@ -12,3 +12,7 @@
 - [IN PROGRESS] Block manifestation summon temporary blocks instead of everlasting blocks
 - [IN PROGRESS] Block manifestation on entity summon the block in a unreachable area before the player interact with it. Probably should allow use crafting table and containers blocks, but I think the block need to be near
 - [IN PROGRESS] Block manifestation simulate player walking on for a period of time
+
+## More Spirit Types
+- [IN PROGRESS] Command Spirit
+- [IN PROGRESS] Transformation Spirit
