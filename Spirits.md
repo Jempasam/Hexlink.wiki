@@ -1,16 +1,20 @@
 # Introduction
 Spirits represent physical objects in the spirit world. Thanks to new patterns and great focus, you will be able to extract the spirits of different physical objects as a iota and then be able to manifest them.
 
-# Great focus
-To get spirit iota, you have to find a Great Focus. Great focus are like focus but not rewritable and can be used for spirit extraction. You can find these in chests. Most of the time they are already filled with a spirit iotas but if you find an empty one, you can use spirit extraction to fill it with any spirit.
-![image](https://github.com/Jempasam/Hexlink/assets/65395998/0aa29006-b603-4591-94dd-c032925d8809)
+# Spiritual Tablets ![tablet](https://github.com/Jempasam/Hexlink/assets/65395998/394aeb74-e4eb-41ab-a8a2-91ef3e6edbd3)
+To get spirit iota, you have to find a Spiritual Tablet. You can read a Spirit Iota from these, Spirit Iota are used in Spirit Spells.  You can find these in chests. Most of the time they are already filled with a Spirit but if you find an empty one, you can use Spirit Extraction to fill it with any spirit.
+![image](https://github.com/Jempasam/Hexlink/assets/65395998/c69779f9-5123-4fa8-8dc3-1032aee35d50)
 
-Different types of Great Focus can store different types of spirits.
+Different types of Tablets can store different types of spirits.
+
+# Soul Bags
+![image](https://github.com/Jempasam/Hexlink/assets/65395998/3641c5bb-4981-4064-a11b-1e95891451a8)
+To use a Spirit Spell, you also need Souls. Souls are stored in a soul bag, when you manifest a Spirit, it consume a soul. You can fill a Soul Bag using Spirit Extraction
 
 # Spirit Extraction
 ![image](https://github.com/Jempasam/Hexlink/assets/65395998/b2a67e41-9e06-4a66-bf8d-7a0d05f9a152)
 
-Use this spell on a entity with a Great Iota in the other hand to extract its spirit. 
+Use this spell on a entity with a Soul Bag or a Spiritual Tablet in the other hand to extract its spirit. 
 - A dropped block item for block spirits
 - Any dropped item for item spirits
 - A dropped potion item for potion spirits
@@ -18,17 +22,18 @@ Use this spell on a entity with a Great Iota in the other hand to extract its sp
 
 The entity is killed in the process and you have an high chance to fail the extraction.  
 Living entities need to have their health below or equals to 4.  
-Dropped items stack count is taken into account.
+Dropped items stack count, durability is taken into account.
+Potion duration and level is taken into account.
 Extracting Entity Spirit have 2 time more chance to succeed.  
 You can change the chance of success with the gamerule **spiritExtractionSuccessProb**.  
-(The chance of success for item, block or potion spirit and half the chance of success for entity spirit )
+(The chance of success for item, block or potion spirit and 1/4 the chance of success for entity spirit by default )
 
 # Using Spirits
 ![image](https://github.com/Jempasam/Hexlink/assets/65395998/17b93067-6007-4c29-bdca-38d9ef91a255)
 
 ## Spirit Manifestation
-With spirit manifestation you can manifest a spirit in the physical realm. You need a spirit iota to manifest, a position or an entity as the manifestation target and a power of manifestation.
-For example: If you manifest a block at a position, you can summon a block or if you manifest an entity spirit on an entity, you summon an entity riden by the targeted entity.
+With Spirit Manifestation you can manifest a spirit in the physical realm. You need a spirit iota to manifest, a position or an entity as the manifestation target and a power of manifestation.
+For example: If you manifest a block at a position, you can summon a block or if you manifest an entity spirit on an entity, you summon an entity ridden by the targeted entity.
 ### ![block_focus](https://github.com/Jempasam/Hexlink/assets/65395998/0ce20739-2aa9-4ce9-8a03-1e872be73a0a)Block Spirit
 
 If manifested at a position, it summon the block. If manifested at an entity, it simulate the entity stepping on the block or interacting with it.
