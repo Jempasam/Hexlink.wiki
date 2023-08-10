@@ -1,5 +1,5 @@
-![Hexlink](https://github.com/Jempasam/Hexlink/assets/65395998/4ac285da-eebe-4636-ac9a-b703aa9b96a2)
-## Great Focuses and Spirit ![](https://github.com/Jempasam/Hexlink/assets/65395998/0ce20739-2aa9-4ce9-8a03-1e872be73a0a)![](https://github.com/Jempasam/Hexlink/assets/65395998/54825da2-55c1-44cc-b0f9-424114bbb9c4)![](https://github.com/Jempasam/Hexlink/assets/65395998/e3da20d4-e29b-4548-974a-09849a106c01)![](https://github.com/Jempasam/Hexlink/assets/65395998/63762e0c-412e-4022-a963-5150f383235e)
+![HexlinkBalanced](https://github.com/Jempasam/Hexlink/assets/65395998/f9deb3a1-5ca7-40af-bb27-5369ec6f6ebb)
+## Tablets and Spirit ![tablet](https://github.com/Jempasam/Hexlink/assets/65395998/394aeb74-e4eb-41ab-a8a2-91ef3e6edbd3)
 [Spirits](https://github.com/Jempasam/Hexlink/wiki/Spirits)
 
 ## Upgraded Book ![upgraded_book_empty](https://github.com/Jempasam/Hexlink/assets/65395998/a00eaf0c-4561-480b-9fa1-9317acf1019a)
