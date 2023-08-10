@@ -9,7 +9,7 @@
 
 ## Configuration
 ```diff
-- [NEW] Black list and white list for spirit targets
+! [NEW] Black list and white list for spirit targets
 ```
 
 ## Block Manifestation rework
