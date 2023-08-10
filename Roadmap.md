@@ -1,8 +1,8 @@
 # Roadmap
 ## Rebalance
-- [IN PROGRESS] Configurable extraction success rate for each spirit type in config
-- [IN PROGRESS] A bag spirit extractable to, that count how many spirit it contains and from where spirits are consumed for using spirit manifestation
-- [IN PROGRESS] Configurable bag spirit usage for each spirit type in config
+- [NEXT UPDATE] Configurable extraction success rate for each spirit type in datapack
+- [NEXT UPDATE] A bag spirit extractable to, that count how many spirit it contains and from where spirits are consumed for using spirit manifestation
+- [NEXT UPDATE] Configurable bag spirit usage for each spirit type in config
 - [IN PROGRESS] Block manifestation summon temporary blocks instead of everlasting blocks
 
 ## Configuration
