@@ -1,15 +1,15 @@
 # Roadmap
 ## Rebalance
 ```diff
-! [NEXT UPDATE] Configurable extraction success rate for each spirit type in datapack
-! [NEXT UPDATE] A bag spirit extractable to, that count how many spirit it contains and from where spirits are consumed for using spirit manifestation
-! [NEXT UPDATE] Configurable bag spirit usage for each spirit type in config
+! [NEW] Configurable extraction success rate for each spirit type in datapack
+! [NEW] A bag spirit extractable to, that count how many spirit it contains and from where spirits are consumed for using spirit manifestation
+! [NEW] Configurable bag spirit usage for each spirit type in config
 - [IN PROGRESS] Block manifestation summon temporary blocks instead of everlasting blocks
 ```
 
 ## Configuration
 ```diff
-- [IN PROGRESS] Black list and white list for spirit targets
+- [NEW] Black list and white list for spirit targets
 ```
 
 ## Block Manifestation rework
