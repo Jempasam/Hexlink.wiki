@@ -13,3 +13,7 @@ New 2-colors custom pigments, expensives to craft but you can find predefined on
 
 ## Focus Collar
 Simple focus trinket you can read from and to.
+
+![tablets](https://cdn.modrinth.com/data/1xOBKCjv/4a931c07f11c610da5b158be3c99bffa8faee80f.png)
+![bag](https://github.com/Jempasam/Hexlink/assets/65395998/b974da2e-01aa-437d-9f1c-5ecf5bae7c94)
+![pigment](https://github.com/Jempasam/Hexlink/assets/65395998/f9a5b6f1-7a14-483d-8c1c-4c1adf0c36c1)
