@@ -9,10 +9,14 @@ A better version of the spellbook:
 - If he is filled with a Spell Iota, it evaluate it, if he is filled with any other iota it add it on your stack and if it is filled with a list iota, it does the same on each iota of the list. You can then use iotas as constant values
 
 ## Mixed Pigment
-New 2-colors custom pigments, expensives to craft but you can find predefined ones in various chests.
+New 2-colors custom pigments, expensives to craft but you can find predefined ones in various chests.  
+Using any gradient will also affect your casting GUI color.
+
+![colored_casting](https://github.com/Jempasam/Hexlink/assets/65395998/4b428366-c597-45a1-a600-60505a54b9b1)
 
 ## Focus Collar
 Simple focus trinket you can read from and to.
+
 
 ![tablets](https://cdn.modrinth.com/data/1xOBKCjv/4a931c07f11c610da5b158be3c99bffa8faee80f.png)
 ![bag](https://github.com/Jempasam/Hexlink/assets/65395998/b974da2e-01aa-437d-9f1c-5ecf5bae7c94)
