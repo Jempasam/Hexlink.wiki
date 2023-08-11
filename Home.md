@@ -14,6 +14,7 @@ Using any gradient will also affect your casting GUI color.
 
 ![colored_casting](https://github.com/Jempasam/Hexlink/assets/65395998/4b428366-c597-45a1-a600-60505a54b9b1)
 
+
 ## Focus Collar
 Simple focus trinket you can read from and to.
 
