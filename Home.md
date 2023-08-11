@@ -12,7 +12,7 @@ A better version of the spellbook:
 New 2-colors custom pigments, expensives to craft but you can find predefined ones in various chests.  
 Using any gradient will also affect your casting GUI color.
 
-![colored_casting](https://github.com/Jempasam/Hexlink/assets/65395998/4b428366-c597-45a1-a600-60505a54b9b1)
+![colored_casting2](https://github.com/Jempasam/Hexlink/assets/65395998/ec156950-98ad-403e-ad8f-138ac7260c76)
 
 
 ## Focus Collar
