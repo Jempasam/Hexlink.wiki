@@ -10,3 +10,8 @@ https://github.com/Jempasam/Hexlink/assets/65395998/d1efbdc5-0306-4b46-b53b-6b70
 # Ultra Bow (Bow Spirit with Impulse)
 https://github.com/Jempasam/Hexlink/assets/65395998/37f96d6d-7db8-4c69-9235-2494869a8028
 
+# Flying Boat (Boat Spirit, Fireball Spirit, Stick Spirit)
+https://github.com/Jempasam/Hexlink/assets/65395998/b9944db3-27c9-4c09-b5bb-9b4117df8c6a
+
+
+
