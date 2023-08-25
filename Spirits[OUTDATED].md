@@ -1,3 +1,4 @@
+[OUTDATED]
 # Introduction
 Spirits represent physical objects in the spirit world. Thanks to new patterns and great focus, you will be able to extract the spirits of different physical objects as a iota and then be able to manifest them.
 
