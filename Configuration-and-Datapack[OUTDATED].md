@@ -1,3 +1,4 @@
+[OUTDATED]
 # Configuration and Datapack
 Hexlink use data resources for its configuration
 ## Data Structure
