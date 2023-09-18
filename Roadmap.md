@@ -1,7 +1,7 @@
 # Next Changelog
 - Focus Collar softly removed, made uncraftable and FORBIDDEN
-- + Special Wand, a customisable wand you can program how it treat the new pattern and the player stack each time the player draw a pattern using it.
-- + Color spirit extraction and vortex recipes
+- +Special Wand, a customisable wand you can program how it treat the new pattern and the player stack each time the player draw a pattern using it.
+- +Color spirit extraction and vortex recipes
 - + data driven spirits extractors
 - Changed loot tables
 - + random and usable variant of philosophical crystal, haunted crystal
