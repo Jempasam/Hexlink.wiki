@@ -1,5 +1,6 @@
 # Next Changelog
 - +Special Wand, a customisable wand you can program how it treat the new pattern and the player stack each time the player draw a pattern using it.
+- +Big Tablet, a spirit storage block
 - +Color spirit extraction and vortex recipes
 - +Data driven spirits extractors
 - Updated loot tables with way more differents loots
