@@ -3,6 +3,7 @@
 - +Big Tablet, a spirit storage block
 - +Color spirit extraction and vortex recipes
 - +Data driven spirits extractors
+- Vortex and Big Tablet have now a limit of spirits they can contains
 - Updated loot tables with way more differents loots
 - +Random and usable variant of philosophical crystal, haunted crystal
 - Focus Collar softly removed, made uncraftable and FORBIDDEN
