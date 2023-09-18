@@ -5,7 +5,7 @@
 - Updated loot tables with way more differents loots
 - +Random and usable variant of philosophical crystal, haunted crystal
 - Focus Collar softly removed, made uncraftable and FORBIDDEN
-- Changed creative tab new sorting
+- Updated creative tab sorting
 - Translations update
 
 # Roadmap
