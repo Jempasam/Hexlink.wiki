@@ -59,7 +59,7 @@ Be careful, the telescope shows a sequence of the same spirit as a single spirit
 
 For example, in this case:
 
-![STONE 2, DIRT 2](https://github.com/Jempasam/Hexlink/blob/master/imgs/vortex_tuto1.jpg?raw=true)
+![STONE 2, DIRT 2 |](https://github.com/Jempasam/Hexlink/blob/master/imgs/vortex_tuto1.jpg?raw=true)
 
 The vortex contains the spirit sequence: STONE,STONE,EARTH,EARTH
 
@@ -67,11 +67,11 @@ And therefore do not respect the recipe: STONE, EARTH
 
 So remember to insert the spirits as follows: STONE, EARTH, STONE, EARTH
 
-![STONE 1, DIRT 1, STONE 1, DIRT 1](https://github.com/Jempasam/Hexlink/blob/master/imgs/vortex_tuto2.jpg?raw=true)
+![STONE 1, DIRT 1, STONE 1, DIRT 1 |](https://github.com/Jempasam/Hexlink/blob/master/imgs/vortex_tuto2.jpg?raw=true)
 
 Once the spirits mix, the result is transferred to the output of the vortex.
 
-https://github.com/Jempasam/Hexlink/blob/master/imgs/vortex_tuto3.jpg?raw=true
+![OAK LOG 1 | FIRE 1](https://github.com/Jempasam/Hexlink/blob/master/imgs/vortex_tuto3.jpg?raw=true)
 
 The exit from the vortex is part of the vortex's spirit suite, and therefore mixing can take place straddling the input and output content of the vortex.
 
