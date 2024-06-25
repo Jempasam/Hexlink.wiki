@@ -77,8 +77,8 @@ The exit from the vortex is part of the vortex's spirit suite, and therefore mix
 
 Important detail: For a vortex recipe, the spirits must respect the required spirit sequence and the spirit sequence have to start from the first spirit contained in the vortex.
 
-A vortex containing [STONE,DIRT,GRASS|] don't respect the recipe [DIRT,GRASS]=>PATH.
+A vortex containing [STONE,DIRT,GRASS| ] don't respect the recipe [DIRT,GRASS]=>PATH.
 
-A vortex containing [DIRT,GRASS,STONE|] do respect the recipe [DIRT,GRASS]=>PATH.
+A vortex containing [DIRT,GRASS,STONE| ] do respect the recipe [DIRT,GRASS]=>PATH.
 
 Once the spirits are mixed, the vortex will contain [STONE|PATH] which respect the recipe [STONE,PATH].
