@@ -31,10 +31,6 @@ A media vortex can be summoned using Vortex Formation, it can contains Spirit fo
 ![pigment](https://github.com/Jempasam/Hexlink/assets/65395998/f9a5b6f1-7a14-483d-8c1c-4c1adf0c36c1)
 New 2-colors custom pigments, you can find predefined ones in various chests and craft them.  
 
-- Pigments also now change patterns colors in the casting gui. (it can be disabled in client config)
-
-![colored_casting2](https://github.com/Jempasam/Hexlink/assets/65395998/ec156950-98ad-403e-ad8f-138ac7260c76)
-
 ## Focus Collar
 Simple focus trinket you can read from and to.
 
