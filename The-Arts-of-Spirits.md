@@ -6,6 +6,8 @@ The art of spirits is divided into 4 main disciplines:
 - Cooking: The transformation of minds by mixing or the concoction of cakes and gratin using local ingredients.
 
 ## Extraction
+![A representation of a creeper spirit being extracted into a bag with a purple crystal](https://github.com/Jempasam/Hexlink/blob/master/imgs/extraction.png?raw=true)
+
 To extract a spirit, a spirit manipulator must have 3 things:
 - A physical object from which to extract the spirit, always as an entity
 - An extraction catalyzer, a crystal extractor
@@ -21,6 +23,8 @@ Mind storage can be a media vortex, a player holding a bag or tablet, an item fr
 The crystal can be thrown on the ground, in an item frame, in the hand of the spirit manipulator (it must then target itself as an extraction catalyst).
 
 ## Manipulation
+![A representation of a spirit being moved from a bag to a bag](https://github.com/Jempasam/Hexlink/blob/master/imgs/manipulation.png?raw=true)
+
 A spirit manipulator must know how to manipulate spirits well.
 
 Thanks to the Spirit Transfer pattern, he can transfer spirits from one storage to another.
@@ -40,18 +44,39 @@ Per example, a spirit of enchantment must be manifested on the correct item.
 You can also test the proximity between a physical object and a spirit, for example to check if a monster is a creeper, or a block, dirt.
 
 ## Cooking
+![A representation of a spirit being moved from a bag to a bag](https://github.com/Jempasam/Hexlink/blob/master/imgs/vortex.png?raw=true)
+
 This part will focus on spirit cooking, pie concoction is a more complex subject that cannot be summarised in a simple ancient grimoire of forbidden powerful magic.
+
 To mix minds you must first invoke a media vortex, using the "Vortex Formation" pattern.
 After a very short time, a vortex of empty media disappears.
 It is therefore necessary to quickly transfer spirits there using the art of spirit manipulation.
 Once filled with at least one spirit, if no spirit leaves or enters the vortex, it still disappears but after several minutes.
-If the vortex is filled with the correct spirits in the correct order starting from the vortex entrance, it can mix them to form new spirits. To see the inside of a vortex, the most commonly used method is to look through an amethyst telescope. It is a very sensitive stone to the spirits. Be careful, the telescope shows a sequence of the same spirit as a single spirit associated with a number but these are indeed spirits in a row.
+
+If the vortex is filled with the correct spirits in the correct order starting from the vortex entrance, it can mix them to form new spirits. To see the inside of a vortex, the most commonly used method is to look through an amethyst telescope. Its crystal is very sensitive to the spirits.
+
+Be careful, the telescope shows a sequence of the same spirit as a single spirit associated with a number but these are indeed spirits in a row.
+
 For example, in this case:
-[PICTURE]
+
+![STONE 2, DIRT 2](https://github.com/Jempasam/Hexlink/blob/master/imgs/vortex_tuto1.jpg?raw=true)
+
 The vortex contains the spirit sequence: STONE,STONE,EARTH,EARTH
+
 And therefore do not respect the recipe: STONE, EARTH
+
 So remember to insert the spirits as follows: STONE, EARTH, STONE, EARTH
 
-Once the spirits mix, the result is transferred to the exit of the vortex.
+![STONE 1, DIRT 1, STONE 1, DIRT 1](https://github.com/Jempasam/Hexlink/blob/master/imgs/vortex_tuto2.jpg?raw=true)
 
-The exit from the vortex is part of the vortex's spirit suite, and therefore mixing can take place straddling the entrance and exit of the vortex.
+Once the spirits mix, the result is transferred to the output of the vortex.
+
+The exit from the vortex is part of the vortex's spirit suite, and therefore mixing can take place straddling the input and output content of the vortex.
+
+Important detail: For a vortex recipe, the spirits must respect the required spirit sequence and the spirit sequence have to start from the first spirit contained in the vortex.
+
+A vortex containing [STONE,DIRT,GRASS|] don't respect the recipe [DIRT,GRASS]=>PATH.
+
+A vortex containing [DIRT,GRASS,STONE|] do respect the recipe [DIRT,GRASS]=>PATH.
+
+Once the spirits are mixed, the vortex will contain [STONE|PATH] which respect the recipe [STONE,PATH].
