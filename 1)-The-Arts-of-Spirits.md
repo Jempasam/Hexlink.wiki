@@ -71,6 +71,8 @@ So remember to insert the spirits as follows: STONE, EARTH, STONE, EARTH
 
 Once the spirits mix, the result is transferred to the output of the vortex.
 
+https://github.com/Jempasam/Hexlink/blob/master/imgs/vortex_tuto3.jpg?raw=true
+
 The exit from the vortex is part of the vortex's spirit suite, and therefore mixing can take place straddling the input and output content of the vortex.
 
 Important detail: For a vortex recipe, the spirits must respect the required spirit sequence and the spirit sequence have to start from the first spirit contained in the vortex.
