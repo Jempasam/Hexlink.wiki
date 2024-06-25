@@ -1,21 +1,9 @@
 ![Hexlink2](https://github.com/Jempasam/Hexlink/blob/master/imgs/Hexlink2.png?raw=true)
 
-/!\
-THIS WIKI IS OUTDATED
-/!\
+# Why and What
+Adding a lot of spell effects takes time. This mod simply adds a way for hexcasting to interact with many in-game elements such as blocks, items, potions, enchantments, and entities. You can extract, store, move, and manifest spirits that are similar to [I DONT REMEMBER WHICH ADDON] motes.
 
-[OUTDATED WARNING][OUTDATED WARNING][OUTDATED WARNING][OUTDATED WARNING]
-EVERYTHING IS PROBABLY OUTDATED
-[OUTDATED WARNING][OUTDATED WARNING][OUTDATED WARNING][OUTDATED WARNING]
-WAIT UNTIL I MAKE CORRECTIONS
-[OUTDATED WARNING][OUTDATED WARNING][OUTDATED WARNING][OUTDATED WARNING]
-
-/!\
-THIS WIKI IS OUTDATED
-/!\
-
-# Why
-Adding a good number of spell effects is time consuming. This mod just add a way for hex casting to interact with many interface like blocks, items or entities. Like the motes from Hexbound but for Entity, Potion and blocks too.
+Oh and also, there is an improved spellbook, NBT extraction patterns, a personalized staff that contains a spell and calls it by giving it the drawn pattern...
 
 # Content
 ## Upgraded Book  ![upgraded_book_empty](https://github.com/Jempasam/Hexlink/assets/65395998/a00eaf0c-4561-480b-9fa1-9317acf1019a)
@@ -23,8 +11,7 @@ A better version of the spellbook:
 
 - He cast spell using the caster stack so you can add iotas on your stack as an input and he can can leave iotas on the stack as an output.
 - You can cast a spell by right clicking with it
-- If he is filled with a Spell Iota, it evaluate it, if he is filled with any other iota it add it on your stack and if it is filled with a list iota, it does the same on each iota of the list. You can then use iotas as constant values
-
+- Colorable! With a color for the whole book and a color for each pages !
 
 ## Spirits
 ![spirits](https://github.com/Jempasam/Hexlink/blob/master/imgs/Spirit.gif?raw=true)
@@ -45,9 +32,6 @@ A media vortex can be summoned using Vortex Formation, it can contains Spirit fo
 ## Mixed Pigment
 ![pigment](https://github.com/Jempasam/Hexlink/assets/65395998/f9a5b6f1-7a14-483d-8c1c-4c1adf0c36c1)
 New 2-colors custom pigments, you can find predefined ones in various chests and craft them.  
-
-## Focus Collar
-Simple focus trinket you can read from and to.
 
 # Examples
 https://github.com/Jempasam/Hexlink/wiki/Exemples-Spells)
