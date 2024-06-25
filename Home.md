@@ -1,9 +1,19 @@
 ![Hexlink2](https://github.com/Jempasam/Hexlink/blob/master/imgs/Hexlink2.png?raw=true)
+
+/!\
+THIS WIKI IS OUTDATED
+/!\
+
 [OUTDATED WARNING][OUTDATED WARNING][OUTDATED WARNING][OUTDATED WARNING]
 EVERYTHING IS PROBABLY OUTDATED
 [OUTDATED WARNING][OUTDATED WARNING][OUTDATED WARNING][OUTDATED WARNING]
 WAIT UNTIL I MAKE CORRECTIONS
 [OUTDATED WARNING][OUTDATED WARNING][OUTDATED WARNING][OUTDATED WARNING]
+
+/!\
+THIS WIKI IS OUTDATED
+/!\
+
 # Why
 Adding a good number of spell effects is time consuming. This mod just add a way for hex casting to interact with many interface like blocks, items or entities. Like the motes from Hexbound but for Entity, Potion and blocks too.
 
