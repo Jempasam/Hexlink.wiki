@@ -49,26 +49,26 @@ You can also test the proximity between a physical object and a spirit, for exam
 This part will focus on spirit cooking, pie concoction is a more complex subject that cannot be summarised in a simple ancient grimoire of forbidden powerful magic.
 
 To mix minds you must first invoke a media vortex, using the "Vortex Formation" pattern.
-After a very short time, a vortex of empty media disappears.
-It is therefore necessary to quickly transfer spirits there using the art of spirit manipulation.
+After a very short time, a empty vortex of media disappears.
+It is therefore necessary to quickly transfer spirits in the vortex using the art of spirit manipulation.
 Once filled with at least one spirit, if no spirit leaves or enters the vortex, it still disappears but after several minutes.
 
-If the vortex is filled with the correct spirits in the correct order starting from the vortex entrance, it can mix them to form new spirits.
+If the vortex is filled with the correct spirits in the correct order starting from the vortex input, it can mix them to form new spirits.
 
 ```
 I also read, I don't remember where, that there was a kind of library listing all the past,
 present and future knowledge accumulated and that magicians around the world will accumulate.
-If I could have access to it I might be able to find out what recipe I can make with the magic vortexes.
-If I remember correctly, this library is called Hi'Emish, IMeHi, EMI, i don't really remember,
+If I could have access to it I might be able to find out what recipe I can make with the media vortexes.
+If I remember correctly, this library is called Hi'Emish, IMeHi, EMI, I don't really remember,
 I was only able to find this drawing in my books.
 ```
 ![A screenshot of a recipe shown in EMI](https://github.com/Jempasam/Hexlink/blob/master/imgs/emisupport.png?raw=true)
 
-[Open the doors of your mind, enter the ModRealm, and accessto the Hi'Emi](https://modrinth.com/mod/emi)
+[Open the doors of your mind, enter the ModRealm, and access to the Hi'Emi](https://modrinth.com/mod/emi)
 
-To see the inside of a vortex, the most commonly used method is to look through an amethyst lens. This crystal is very sensitive to the spirits.
+To see the inside of a vortex, the most commonly used method is to look through an amethyst lens. This crystal is very sensitive to the spiritual energy.
 
-Be careful, the lens shows a sequence of the same spirit as a single spirit associated with a number but these are indeed spirits in a row.
+Be careful, the lens shows a sequence of the same spirit as a single spirit associated with a count but these are indeed spirits in a sequence.
 
 For example, in this case:
 
