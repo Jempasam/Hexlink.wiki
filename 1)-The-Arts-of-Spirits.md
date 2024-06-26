@@ -53,9 +53,22 @@ After a very short time, a vortex of empty media disappears.
 It is therefore necessary to quickly transfer spirits there using the art of spirit manipulation.
 Once filled with at least one spirit, if no spirit leaves or enters the vortex, it still disappears but after several minutes.
 
-If the vortex is filled with the correct spirits in the correct order starting from the vortex entrance, it can mix them to form new spirits. To see the inside of a vortex, the most commonly used method is to look through an amethyst telescope. Its crystal is very sensitive to the spirits.
+If the vortex is filled with the correct spirits in the correct order starting from the vortex entrance, it can mix them to form new spirits.
 
-Be careful, the telescope shows a sequence of the same spirit as a single spirit associated with a number but these are indeed spirits in a row.
+```
+I also read, I don't remember where, that there was a kind of library listing all the past,
+present and future knowledge accumulated and that magicians around the world will accumulate.
+If I could have access to it I might be able to find out what recipe I can make with the magic vortexes.
+If I remember correctly, this library is called Hi'Emish, IMeHi, EMI, i don't really remember,
+I was only able to find this drawing in my books.
+```
+![A screenshot of a recipe shown in EMI](https://github.com/Jempasam/Hexlink/blob/master/imgs/emisupport.png?raw=true)
+
+[Open the doors of your mind, enter the ModRealm, and accessto the Hi'Emi](https://modrinth.com/mod/emi)
+
+To see the inside of a vortex, the most commonly used method is to look through an amethyst lens. This crystal is very sensitive to the spirits.
+
+Be careful, the lens shows a sequence of the same spirit as a single spirit associated with a number but these are indeed spirits in a row.
 
 For example, in this case:
 
@@ -69,11 +82,11 @@ So remember to insert the spirits as follows: STONE, EARTH, STONE, EARTH
 
 ![STONE 1, DIRT 1, STONE 1, DIRT 1 |](https://github.com/Jempasam/Hexlink/blob/master/imgs/vortex_tuto2.jpg?raw=true)
 
-Once the spirits mix, the result is transferred to the output of the vortex.
+Once the spirits are mixed, the result is transferred to the vortex output.
 
 ![OAK LOG 1 | FIRE 1](https://github.com/Jempasam/Hexlink/blob/master/imgs/vortex_tuto3.jpg?raw=true)
 
-The exit from the vortex is part of the vortex's spirit suite, and therefore mixing can take place straddling the input and output content of the vortex.
+The vortex output is part of the vortex's spirit sequence, and therefore mixing can take place straddling the input and output content of the vortex.
 
 Important detail: For a vortex recipe, the spirits must respect the required spirit sequence and the spirit sequence have to start from the first spirit contained in the vortex.
 
