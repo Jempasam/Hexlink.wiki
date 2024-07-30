@@ -1,5 +1,5 @@
 # Datapacks / Data Format
-Hexlink is completely datadriven, this section of the wiki will cover his data format.
+Hexlink is completely data driven, this section of the wiki will cover its data format.
 
 ## Spirit Format : SPIRIT
 A instance of spirit format.
@@ -25,6 +25,27 @@ A instance of spirit format.
 
 {"type": "hexlink:color", "value": DECIMAL_COLOR_RGB_VALUE} // A color spirit
 // Example: {"type": "hexlink:color", "value": 255}  A red color spirit
+
+{
+  "type": "hexlink:function",
+    "value": {
+      "manifestIn": MC_FUNCTION_NAME,
+      "manifestInCost": INT,
+      "manifestAt": MC_FUNCTION_NAME,
+      "manifestAtCost": INT
+    }
+}
+/* Example
+{
+  "type": "hexlink:function",
+  "value": {
+    "manifestIn": "hexlink:creative_switch",
+    "manifestInCost": 1000,
+    "manifestAt": "hexlink:bedrock",
+    "manifestAtCost": 1000
+  }
+}
+*/
 ```
 
 ## Vortex Recipes
@@ -180,3 +201,46 @@ Like this:
   "result": [ { "type": "hexlink:block", "value": "minecraft:barrier" } ]
 }
 ```
+
+## Special Spirits
+Location: `data / [namespace] / special_spirits`
+
+You can create your own custom spirits.
+```js
+{
+  "all": SPIRIT, // [OPTIONAL] The spirit manifested when this spirit is manifested
+  "at": SPIRIT, // [OPTIONAL] The spirit manifested when this spirit is manifested at a position
+  "in": SPIRIT, // [OPTIONAL] The spirit manifested when this spirit is manifested on an entity
+  "name": TEXT_ELEMENT, // The name of the content of the spirit
+  "color": DECIMAL_COLOR_RGB_VALUE // The color of the spirit
+}
+```
+/* Examples
+{
+  "at": {"type": "hexlink:block", "value": "minecraft:oak_leaves"},
+  "in": {"type": "hexlink:potion", "value": "minecraft:regeneration"},
+  "name": {"text": "Life Element"},
+  "color": 11010000
+}
+
+{
+  "all": {"type": "hexlink:entity", "value": "minecraft:lightning_bolt"},
+  "name": {"text": "Lightning Element"},
+  "color": 16776999
+}
+
+{
+  "all": {
+    "type": "hexlink:function",
+    "value": {
+      "manifestIn": "hexlink:creative_switch",
+      "manifestInCost": 1000,
+      "manifestAt": "hexlink:bedrock",
+      "manifestAtCost": 1000
+    }
+  },
+  "name": {"text": "God Element"},
+  "color": 16777215
+}
+
+*/
