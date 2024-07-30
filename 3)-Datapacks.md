@@ -1,0 +1,1 @@
+Hexlink is completely datadriven, this section of the wiki will cover his data format.
