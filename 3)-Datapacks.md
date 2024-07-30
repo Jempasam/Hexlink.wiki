@@ -1,7 +1,7 @@
 # Datapacks / Data Format
 Hexlink is completely datadriven, this section of the wiki will cover his data format.
 
-## Spirit Format
+## Spirit Format : SPIRIT
 A instance of spirit format.
 
 ```js
@@ -30,29 +30,32 @@ A instance of spirit format.
 ## Vortex Recipes
 Location: `data / [namespace] / vortex_recipes`
 
-
 You can add your own vortex recipes with a datapack.
+
 ### Simple
 A simple vortex recipe with a fixed ingredient list and a fixed result list.
-`
+```js
+{
+  "type": "hexlink:simple",
+  "input": [ SPIRIT, ... ],
+  "result": [ SPIRIT, ... ]
+}
+/* Example
 {
   "type": "hexlink:simple",
   "input": [
-    {"type": "hexlink:item", "value": "minecraft:flint_and_steel"},
-    {"type": "hexlink:special", "value": "hexlink:dark_element"}
+    {"type": "hexlink:block", "value": "minecraft:iron_block"},
+    {"type": "hexlink:block", "value": "minecraft:iron_block"},
+    {"type": "hexlink:block", "value": "minecraft:iron_block"},
+    {"type": "hexlink:block", "value": "minecraft:iron_block"},
+    {"type": "hexlink:block", "value": "minecraft:pumpkin"}
   ],
   "result": [
-    {"type": "hexlink:potion", "value": "minecraft:blindness"},
-    {"type": "hexlink:potion", "value": "minecraft:blindness"},
-    {"type": "hexlink:potion", "value": "minecraft:blindness"},
-    {"type": "hexlink:potion", "value": "minecraft:blindness"},
-    {"type": "hexlink:potion", "value": "minecraft:blindness"},
-
-    {"type": "hexlink:potion", "value": "minecraft:wither"},
-    {"type": "hexlink:potion", "value": "minecraft:wither"},
-    {"type": "hexlink:potion", "value": "minecraft:wither"},
-    {"type": "hexlink:potion", "value": "minecraft:wither"},
-    {"type": "hexlink:potion", "value": "minecraft:wither"}
+    {"type": "hexlink:entity", "value": "minecraft:iron_golem"}
   ]
 }
-`
+*/
+```
+
+### Smelting
+A vortex recipe that smelt a item or block spirit into an item or block spirit, consuming a catalyzer.
