@@ -169,3 +169,14 @@ Produce spirits with the number of inputs based on the composting value of the i
 }
 */
 ```
+
+### Removing A Recipe
+You cannot remove a recipe, but you can overwrite it with an impossible recipe.
+Like this:
+```js
+{
+  "type": "hexlink:simple",
+  "input": [ { "type": "hexlink:block", "value": "minecraft:barrier" } ],
+  "result": [ { "type": "hexlink:block", "value": "minecraft:barrier" } ]
+}
+```
