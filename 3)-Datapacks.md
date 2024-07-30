@@ -32,6 +32,15 @@ Location: `data / [namespace] / vortex_recipes`
 
 You can add your own vortex recipes with a datapack.
 
+### Common Format
+Common properties of all the spirit types.
+```js
+{
+  "type": THE_TYPE_OF_RECIPE,
+  "catalyzer": [ SPIRIT, ... ], // Additional spirits added to the necessary ingredients.
+  "result": [ SPIRIT, ... ], // Additional spirits added to the result
+}
+```
 ### Simple
 A simple vortex recipe with a fixed ingredient list and a fixed result list.
 ```js
@@ -103,15 +112,60 @@ Try crafting an item by placing the input spirits in a pattern.
 /* Example
 {
   "type": "hexlink:pattern",
-  "catalyzer": [
-    {"type": "hexlink:item", "value": "minecraft:iron_shovel"}
-  ],
+  "catalyzer": [ {"type": "hexlink:item", "value": "minecraft:iron_shovel"} ],
   "pattern": [
     [{"input": 0, "mat": 0}, {"input": 1, "mat": 0}, {"input": 2, "mat": 0}],
     [{"input": 3, "mat": 0}, {"input": 4, "mat": 0}, {"input": 5, "mat": 0}],
     [{"input": 6, "mat": 0}, {"input": 7, "mat": 0}, {"input": 8, "mat": 0}]
   ]
 }
+{
+  "type": "hexlink:pattern",
+  "catalyzer": [ {"type": "hexlink:item", "value": "minecraft:iron_axe"} ],
+  "pattern": [
+    [{"input": 0, "mat": 0}, {"input": 1, "mat": 0}],
+    [{"input": 2, "mat": 0}, {"input": 3, "mat": 0}]
+  ]
+}
 */
 When multiple entries have the same material, they must contain the same spirit.
+```
+
+### Color spirit mixing
+Mix the color of two color spirits.
+```js
+{
+  "type": "hexlink:color"
+}
+/* Example
+{
+  "type": "hexlink:color",
+  "catalyzer": [
+    {"type": "hexlink:block", "value": "minecraft:fire"},
+    {"type": "hexlink:block", "value": "minecraft:cauldron"}
+  ],
+  "result": [
+    {"type": "hexlink:block", "value": "minecraft:cauldron"}
+  ]
+}
+*/
+```
+
+### Composting
+Produce spirits with the number of inputs based on the composting value of the input.
+```js
+{
+  "type": "hexlink:composting",
+  "multiplier": INTEGER, // A multiplier applied to the produced composting output.
+  "composting_result": {"type": "hexlink:item", "value": "minecraft:bone_meal"} // The result of the composting
+}
+/* Example
+{
+  "type": "hexlink:composting",
+  "catalyzer": [ {"type": "hexlink:block", "value": "minecraft:composter"} ],
+  "result": [ {"type": "hexlink:block", "value": "minecraft:composter"} ],
+  "multiplier": 10,
+  "composting_result": {"type": "hexlink:item", "value": "minecraft:bone_meal"}
+}
+*/
 ```
