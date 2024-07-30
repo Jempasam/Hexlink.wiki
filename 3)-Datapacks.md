@@ -214,7 +214,6 @@ You can create your own custom spirits.
   "name": TEXT_ELEMENT, // The name of the content of the spirit
   "color": DECIMAL_COLOR_RGB_VALUE // The color of the spirit
 }
-```
 /* Examples
 {
   "at": {"type": "hexlink:block", "value": "minecraft:oak_leaves"},
@@ -242,5 +241,5 @@ You can create your own custom spirits.
   "name": {"text": "God Element"},
   "color": 16777215
 }
-
 */
+```
