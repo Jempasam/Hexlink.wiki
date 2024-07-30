@@ -58,4 +58,60 @@ A simple vortex recipe with a fixed ingredient list and a fixed result list.
 ```
 
 ### Smelting
-A vortex recipe that smelt a item or block spirit into an item or block spirit, consuming a catalyzer.
+A vortex recipe that smelt a item or block spirit into an item or block spirit.
+Work like a furnace.
+```js
+{
+  "type": "hexlink:smelting"
+}
+/* Example
+{
+  "type": "hexlink:smelting",
+  "catalyzer": [ {"type": "hexlink:block", "value": "minecraft:fire"} ]
+}
+*/
+```
+
+### Burning
+A vortex recipe that produces spirits based on the fuel value of an item or spirit block.
+```js
+{
+  "type": "hexlink:burning",
+  "burning_result": SPIRIT // The spirit which the count depend on the carburant value.
+}
+/* Example
+{
+  "type": "hexlink:burning",
+  "catalyzer": [
+    {"type": "hexlink:block", "value": "minecraft:netherrack"}
+  ],
+  "burning_result": {"type": "hexlink:block", "value": "minecraft:fire"}
+}
+*/
+```
+
+### Crafting Pattern
+Try crafting an item by placing the input spirits in a pattern.
+```js
+{
+  "type": "hexlink:pattern",
+  "pattern": [
+    [{"input": NUMBER_OF_THE_SPIRIT_IN_INPUT, "mat": MATERIAL_ID}, ...],
+    ...
+  ]
+}
+/* Example
+{
+  "type": "hexlink:pattern",
+  "catalyzer": [
+    {"type": "hexlink:item", "value": "minecraft:iron_shovel"}
+  ],
+  "pattern": [
+    [{"input": 0, "mat": 0}, {"input": 1, "mat": 0}, {"input": 2, "mat": 0}],
+    [{"input": 3, "mat": 0}, {"input": 4, "mat": 0}, {"input": 5, "mat": 0}],
+    [{"input": 6, "mat": 0}, {"input": 7, "mat": 0}, {"input": 8, "mat": 0}]
+  ]
+}
+*/
+When multiple entries have the same material, they must contain the same spirit.
+```
